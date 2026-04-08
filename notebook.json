@@ -1,0 +1,21 @@
+{
+  "name": "The Wealth Architect",
+  "repository": "Ajay-Resources",
+  "organization": "Ajay-Resources",
+  "category": "wealth",
+  "type": "knowledge-notebook",
+  "description": "Wealth building strategies, financial structures, and economic principles",
+  "tags": [
+    "notebook",
+    "knowledge",
+    "insights",
+    "wealth",
+    "ajay-resources"
+  ],
+  "version": "1.0.0",
+  "created": "2026-04-08",
+  "updated": "2026-04-08",
+  "license": "MIT",
+  "author": "Ajay Prajapat",
+  "status": "active"
+}
